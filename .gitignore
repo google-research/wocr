@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+# Local data and render outputs
+data/wocr_v1.0/
+out/
+fonts/
